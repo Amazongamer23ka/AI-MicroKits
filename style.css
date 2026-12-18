@@ -303,10 +303,16 @@ color: transparent;
 }
 
 .resource-card:hover {
-    background: var(--surface-hover);
-    border-color: var(--primary);
-    transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+    background: linear-gradient(
+        145deg,
+        #211a35,
+        #151322
+    );
+    border-color: #8b5cf6;
+    transform: translateY(-7px);
+    box-shadow:
+        0 12px 30px rgba(139, 92, 246, 0.16),
+        0 0 18px rgba(251, 113, 133, 0.05);
 }
 
 .resource-card > span {
