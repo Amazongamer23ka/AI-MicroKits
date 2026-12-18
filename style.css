@@ -363,15 +363,16 @@ color: transparent;
 
 .resource-card > span {
     display: inline-block;
-    background: rgba(56, 189, 248, 0.10);
-    color: var(--secondary);
-    padding: 5px 10px;
-    border-radius: 5px;
+    background: rgba(139, 92, 246, 0.14);
+    color: #c4b5fd;
+    padding: 6px 11px;
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 6px;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
+    text-transform: uppercase;
 }
-
 .resource-card h3 {
     font-size: 18px;
     margin: 16px 0 10px;
