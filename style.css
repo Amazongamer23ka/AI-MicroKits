@@ -281,8 +281,11 @@ color: transparent;
 }
 
 #searchInput:focus {
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+    border-color: #8b5cf6;
+    box-shadow:
+        0 0 0 3px rgba(139, 92, 246, 0.13),
+        0 0 20px rgba(139, 92, 246, 0.12);
+    background: #171426;
 }
 
 #searchInput::placeholder {
