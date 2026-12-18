@@ -915,3 +915,16 @@ body {
     text-shadow: 0 0 14px rgba(139, 92, 246, 0.3);
     transition: all 0.3s ease;
 }
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(139, 92, 246, 0.5),
+        rgba(251, 113, 133, 0.35),
+        transparent
+    );
+    margin: 35px 0;
+}
