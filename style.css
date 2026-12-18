@@ -909,3 +909,9 @@ body {
         ),
         var(--background);
 }
+
+.resource-card:hover h3 {
+    color: #c4b5fd;
+    text-shadow: 0 0 14px rgba(139, 92, 246, 0.3);
+    transition: all 0.3s ease;
+}
