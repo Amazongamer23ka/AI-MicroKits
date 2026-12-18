@@ -4,14 +4,14 @@
 ========================= */
 
 :root {
-    --background: #090d18;
-    --surface: #111827;
-    --surface-hover: #19243a;
-    --primary: #6366f1;
-    --secondary: #38bdf8;
-    --text: #f1f5f9;
-    --muted: #94a3b8;
-    --border: #263247;
+    --background: #0b0b14;
+    --surface: #151322;
+    --surface-hover: #211a35;
+    --primary: #8b5cf6;
+    --secondary: #fb7185;
+    --text: #f5f3ff;
+    --muted: #a1a1b5;
+    --border: #302743;
 }
 
 * {
