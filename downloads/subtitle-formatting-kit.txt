@@ -1,0 +1,155 @@
+# AI MicroKits
+# SUBTITLE FORMATTING KIT
+## Practical Templates and Guidelines for Video Creators
+
+==================================================
+
+## 1. BASIC SUBTITLE RULES
+
+Use these guidelines to make subtitles clear and easy to read.
+
+- Keep subtitles short and easy to understand.
+- Use one or two lines per subtitle.
+- Avoid displaying too many words at once.
+- Break sentences at natural pauses.
+- Keep punctuation consistent.
+- Synchronize subtitles with the spoken words.
+- Use readable fonts and sufficient contrast.
+- Avoid placing text too close to the screen edges.
+
+## 2. RECOMMENDED FORMATTING
+
+**Short-form videos (TikTok, Reels, Shorts)**
+
+- 3–8 words per subtitle segment.
+- Use short, dynamic phrases.
+- Highlight important keywords when appropriate.
+
+**Long-form videos (YouTube, tutorials)**
+
+- Use complete and readable phrases.
+- Keep sentence breaks natural.
+- Avoid unnecessary line changes.
+
+**Educational videos**
+
+- Keep technical terms accurate.
+- Use consistent terminology.
+- Give viewers enough time to read.
+
+## 3. READY-TO-USE SUBTITLE TEMPLATES
+
+**Template 1 — Short Statement**
+
+[Short sentence or phrase]
+
+**Template 2 — Question and Answer**
+
+Question: [Insert question]
+
+Answer: [Insert answer]
+
+**Template 3 — Step-by-Step Tutorial**
+
+Step 1: [First instruction]
+
+Step 2: [Second instruction]
+
+Step 3: [Final instruction]
+
+**Template 4 — Important Information**
+
+IMPORTANT:
+
+[Insert key information]
+
+**Template 5 — List Format**
+
+1. [First point]
+2. [Second point]
+3. [Third point]
+
+## 4. SUBTITLE STYLE EXAMPLES
+
+**Example A — Conversational**
+
+Original speech:
+"Today I want to show you three simple ways to improve your videos."
+
+Formatted subtitles:
+
+Today I want to show you
+
+three simple ways
+
+to improve your videos.
+
+**Example B — Educational**
+
+Original speech:
+"Artificial intelligence can help creators save time and generate new ideas."
+
+Formatted subtitles:
+
+Artificial intelligence
+
+can help creators save time
+
+and generate new ideas.
+
+**Example C — Promotional**
+
+Original speech:
+"Get started today and discover a smarter way to create content."
+
+Formatted subtitles:
+
+Get started today!
+
+Discover a smarter way
+
+to create content.
+
+## 5. COMMON SUBTITLE MISTAKES
+
+Avoid these problems:
+
+- Long paragraphs on screen.
+- Incorrect spelling or grammar.
+- Poor synchronization.
+- Inconsistent punctuation.
+- Too many different font styles.
+- Low contrast between text and background.
+- Unnatural sentence breaks.
+- Text covering important visual elements.
+
+## 6. FINAL QUALITY CHECKLIST
+
+Before exporting your video, check:
+
+[ ] All spoken words are transcribed correctly.
+
+[ ] Spelling and punctuation are correct.
+
+[ ] Subtitles are synchronized with the audio.
+
+[ ] Text is easy to read.
+
+[ ] Line breaks look natural.
+
+[ ] Subtitle positioning is consistent.
+
+[ ] No text is cut off by the screen edges.
+
+## 7. QUICK CREATOR TIPS
+
+- Read subtitles aloud to check natural phrasing.
+- Use consistent formatting throughout the video.
+- Preview subtitles on a mobile screen.
+- Highlight only the most important words.
+- Always review automatic captions before publishing.
+
+==================================================
+
+AI MicroKits
+Simple Digital Resources for Smarter Content Creation.
