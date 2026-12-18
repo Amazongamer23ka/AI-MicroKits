@@ -363,3 +363,57 @@ body {
         flex: 1 1 40%;
     }
 }
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    padding: 75px 8%;
+    text-align: center;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+}
+
+.contact .container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+.contact p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact .btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact .btn:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 550px) {
+    .contact {
+        padding: 55px 6%;
+    }
+
+    .contact h2 {
+        font-size: 26px;
+    }
+}
