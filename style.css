@@ -86,6 +86,7 @@ body {
 .header nav a:hover {
     color: #c4b5fd;
     text-shadow: 0 0 12px rgba(139, 92, 246, 0.45);
+    transform: translateY(-2px);
 }
 .header nav a::after {
     content: "";
