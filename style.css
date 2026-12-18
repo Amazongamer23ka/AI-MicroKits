@@ -952,3 +952,18 @@ hr {
         transform: translateY(0);
     }
 }
+
+/* MAIN CONTENT ENTRANCE ANIMATION */
+
+main h1,
+main h2,
+main h3,
+main p,
+main a,
+main span,
+main button,
+main input,
+main .category-card,
+main .resource-card {
+    animation: cardAppear 0.6s ease both;
+}
