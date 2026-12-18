@@ -214,9 +214,18 @@ color: transparent;
 
 .categories h2,
 .resources h2 {
-    font-size: 30px;
+    font-size: 32px;
     margin-bottom: 20px;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.8px;
+    background: linear-gradient(
+        100deg,
+        #c4b5fd,
+        #a78bfa 55%,
+        #fb7185
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
 
 .resources > .container > p {
@@ -819,4 +828,28 @@ color: transparent;
     .faq-item {
         padding: 18px;
     }
+}
+
+
+/* =========================
+   SECTION VISUAL DETAILS
+========================= */
+
+.resources {
+    position: relative;
+}
+
+.resources::before {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    margin: 0 auto 35px;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #8b5cf6,
+        #fb7185
+    );
+    opacity: 0.8;
 }
