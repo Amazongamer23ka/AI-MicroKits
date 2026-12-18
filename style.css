@@ -928,3 +928,27 @@ hr {
     );
     margin: 35px 0;
 }
+
+.hero h1 {
+    animation: heroEnter 0.8s ease both;
+}
+
+.hero p {
+    animation: heroEnter 1s ease both;
+}
+
+.hero .btn {
+    animation: heroEnter 1.2s ease both;
+}
+
+@keyframes heroEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
