@@ -175,8 +175,10 @@ color: transparent;
 
 .btn:hover {
     background: linear-gradient(135deg, #a78bfa, #8b5cf6);
-    transform: translateY(-4px);
-    box-shadow: 0 10px 28px rgba(139, 92, 246, 0.3);
+    transform: translateY(-4px) scale(1.03);
+    box-shadow:
+        0 10px 28px rgba(139, 92, 246, 0.3),
+        0 0 22px rgba(251, 113, 133, 0.12);
 }
 
 .hero-buttons {
