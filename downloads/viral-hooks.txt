@@ -1,148 +1,99 @@
 
-AI MICROKITS
-VIRAL HOOKS GENERATOR
-============================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get 60 ready-to-use hooks for your short-form videos.">
+    <title>Viral Hooks Generator | AI MicroKits</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
 
-60 READY-TO-USE OPENING HOOKS FOR SHORT-FORM VIDEOS
+<body>
 
-Version: 1.0
-Category: Video Creation
-Format: TXT
+<header class="header">
+    <div class="container">
+        <a href="../index.html" class="logo">AI MicroKits</a>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../categories.html">Categories</a>
+            <a href="../index.html#resources">Resources</a>
+        </nav>
+    </div>
+</header>
 
---------------------------------------------
-01. CURIOSITY HOOKS
---------------------------------------------
+<main>
+    <section class="resources">
+        <div class="container">
 
-1. Nobody talks about this, but it changes everything.
-2. Here's something I wish I knew earlier.
-3. You're probably missing this important detail.
-4. What happens next might surprise you.
-5. This simple trick could save you hours.
-6. Most people never notice this mistake.
-7. There's a reason nobody tells you this.
-8. I tested something unexpected, and here's what happened.
-9. The truth behind this is more interesting than you think.
-10. Before you move on, you need to see this.
+            <p>
+                <a href="../index.html#resources">
+                    ← Back to Resources
+                </a>
+            </p>
 
---------------------------------------------
-02. PROBLEM-SOLUTION HOOKS
---------------------------------------------
+            <div class="resource-card">
 
-11. Struggling with [PROBLEM]? Try this.
-12. Stop wasting time doing [TASK] the hard way.
-13. If [PROBLEM] keeps happening, watch this.
-14. Here's how to fix [PROBLEM] in a simpler way.
-15. Tired of getting [BAD RESULT]? Start here.
-16. This method helped me overcome [PROBLEM].
-17. Three mistakes making your [RESULT] worse.
-18. You don't need expensive tools to solve this.
-19. Here's a better way to approach [TASK].
-20. Save this if you struggle with [PROBLEM].
+                <span class="resource-tag">VIDEO KIT · TXT</span>
 
---------------------------------------------
-03. CONTROVERSIAL HOOKS
---------------------------------------------
+                <h1>Viral Hooks Generator</h1>
 
-21. Unpopular opinion: [COMMON BELIEF] is overrated.
-22. Not everyone will agree, but here's my take.
-23. Stop following this advice without questioning it.
-24. The popular way isn't always the best way.
-25. I disagree with what most people say about [TOPIC].
-26. Here's why [POPULAR METHOD] doesn't work for everyone.
-27. More effort doesn't always mean better results.
-28. You might be focusing on the wrong thing.
-29. This common advice needs a second look.
-30. Let's challenge what we think we know about [TOPIC].
+                <p>
+                    Create stronger openings for your short-form
+                    videos with 60 ready-to-use hook ideas.
+                </p>
 
---------------------------------------------
-04. STORYTELLING HOOKS
---------------------------------------------
+                <hr>
 
-31. It all started when I made one simple mistake.
-32. I never expected this to happen.
-33. A few months ago, I was struggling with [PROBLEM].
-34. This experience completely changed my perspective.
-35. I tried [METHOD] for seven days. Here's what happened.
-36. One decision taught me an important lesson.
-37. I almost gave up, until I discovered this.
-38. Here's the biggest lesson I learned from [EXPERIENCE].
-39. I wish someone had warned me about this earlier.
-40. Let me tell you how I went from [START] to [RESULT].
+                <h2>What's included?</h2>
 
---------------------------------------------
-05. EDUCATIONAL HOOKS
---------------------------------------------
+                <ul>
+                    <li>10 Curiosity Hooks</li>
+                    <li>10 Problem-Solution Hooks</li>
+                    <li>10 Controversial Hooks</li>
+                    <li>10 Storytelling Hooks</li>
+                    <li>10 Educational Hooks</li>
+                    <li>10 Question Hooks</li>
+                    <li>Customization formulas</li>
+                    <li>Quick usage guide</li>
+                </ul>
 
-41. Here are three things you should know about [TOPIC].
-42. Let me explain [COMPLEX TOPIC] in simple terms.
-43. Beginners should understand this before starting.
-44. This is how [PROCESS] actually works.
-45. Learn this simple technique to improve [SKILL].
-46. Five things I would teach my beginner self.
-47. Here's a quick lesson about [TOPIC].
-48. If you're learning [SKILL], start with this.
-49. The difference between [A] and [B] explained.
-50. Remember these three rules when working with [TOPIC].
+                <hr>
 
---------------------------------------------
-06. QUESTION HOOKS
---------------------------------------------
+                <h2>File Information</h2>
 
-51. Have you ever wondered why [SITUATION] happens?
-52. What would you do if [SCENARIO] happened today?
-53. Are you making this mistake without realizing it?
-54. What's stopping you from achieving [GOAL]?
-55. Did you know there's another way to do this?
-56. Why does nobody explain this properly?
-57. Would you choose [OPTION A] or [OPTION B]?
-58. What if you could improve [RESULT] without [OBSTACLE]?
-59. Have you tried this approach before?
-60. What's one thing you wish you knew about [TOPIC]?
+                <p>Format: TXT</p>
+                <p>Content: 60 original hook ideas</p>
+                <p>Category: Video Kits</p>
+                <p>Price: Free</p>
 
---------------------------------------------
-07. CUSTOMIZATION FORMULAS
---------------------------------------------
+                <hr>
 
-Replace the placeholders with details relevant to
-your audience and content.
+                <h2>Ready to improve your videos?</h2>
 
-[TOPIC]       = Subject of the video
-[PROBLEM]     = Problem your audience experiences
-[RESULT]      = Desired outcome
-[TASK]        = Activity your audience wants to improve
-[SKILL]       = Skill being learned
-[GOAL]        = Audience's objective
-[EXPERIENCE]  = Personal experience
-[START]       = Starting point
-[OPTION A/B]  = Two alternatives
+                <p>
+                    Download your free toolkit and start
+                    creating more engaging video openings.
+                </p>
 
-EXAMPLE:
+                <a
+            href="https://myupload.us/s/3mcct8t"
+            class="btn"
+                target="_blank"
+                >
+                Download Free TXT
+</a>
 
-Original:
-"Struggling with [PROBLEM]? Try this."
+            </div>
+        </div>
+    </section>
+</main>
 
-Customized:
-"Struggling to edit videos faster? Try this."
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 AI MicroKits. All rights reserved.</p>
+    </div>
+</footer>
 
---------------------------------------------
-08. QUICK USAGE GUIDE
---------------------------------------------
-
-1. Identify your target audience.
-2. Choose a hook category.
-3. Replace the placeholders.
-4. Keep the opening short and relevant.
-5. Make sure the video delivers what the hook promises.
-6. Test different hooks to discover what works best.
-
-IMPORTANT:
-A strong hook attracts attention, but the content
-must deliver genuine value.
-
-Avoid misleading claims, fake promises and
-unrelated attention-grabbing statements.
-
---------------------------------------------
-AI MICROKITS
-Small Kits. Smarter Creation.
-============================================
+</body>
+</html>
