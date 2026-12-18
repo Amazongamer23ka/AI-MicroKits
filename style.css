@@ -84,9 +84,9 @@ body {
 }
 
 .header nav a:hover {
-    color: var(--secondary);
+    color: #c4b5fd;
+    text-shadow: 0 0 12px rgba(139, 92, 246, 0.45);
 }
-
 .header nav a::after {
     content: "";
     position: absolute;
