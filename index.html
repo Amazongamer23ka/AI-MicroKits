@@ -4,146 +4,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Discover free AI resources, creative kits and lightweight downloads for content creators.">
-
-    <meta name="theme-color" content="#0b0f19">
-
-    <title>AI MicroKits — Free AI Resources</title>
-
+    <meta name="description" content="AI MicroKits - Practical resources and mini toolkits for AI creators.">
+    <title>AI MicroKits | Creator Resources</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="header">
-        <a href="#" class="logo">
-            AI Micro<span>Kits</span>
-        </a>
+<header class="header">
+    <div class="container">
+        <a href="#" class="logo">AI MicroKits</a>
 
-        <nav class="navigation">
+        <nav>
             <a href="#home">Home</a>
             <a href="#categories">Categories</a>
             <a href="#resources">Resources</a>
         </nav>
-    </header>
+    </div>
+</header>
 
-    <main>
+<main>
 
-        <section class="hero" id="home">
-            <span class="eyebrow">THE CREATOR RESOURCE LIBRARY</span>
+<section class="hero" id="home">
+    <div class="container">
+        <h1>Small Kits. Smarter Creation.</h1>
+        <p>Practical AI resources designed to help creators work faster and better.</p>
+        <a href="#resources" class="btn">Explore Resources</a>
+    </div>
+</section>
 
-            <h1>
-                Small Kits.<br>
-                <span>Big Possibilities.</span>
-            </h1>
+<section class="categories" id="categories">
+    <div class="container">
+        <h2>Explore Categories</h2>
 
-            <p>
-                Discover free AI resources, creative tools
-                and practical kits to improve your workflow.
-            </p>
+        <div class="category-grid">
+            <button onclick="filterCategory('all')">All Resources</button>
+            <button onclick="filterCategory('video')">Video Kits</button>
+            <button onclick="filterCategory('language')">Language Kits</button>
+            <button onclick="filterCategory('visual')">Visual Kits</button>
+            <button onclick="filterCategory('workflow')">Workflow Kits</button>
+        </div>
+    </div>
+</section>
 
-            <a href="#resources" class="hero-button">
-                Explore Resources →
-            </a>
-        </section>
+<section class="resources" id="resources">
+    <div class="container">
 
-        <section class="categories" id="categories">
+        <h2>Latest Resources</h2>
 
-            <div class="section-heading">
-                <span class="eyebrow">EXPLORE</span>
-                <h2>Browse Categories</h2>
-            </div>
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search resources..."
+            aria-label="Search resources"
+        >
 
-            <div class="category-grid">
+        <div class="resource-grid">
 
-                <a href="#resources" class="category-card">
-                    <span class="category-icon">🎬</span>
-                    <h3>Video Kits</h3>
-                    <p>Resources for short-form videos.</p>
-                </a>
+            <article class="resource-card" data-category="video">
+                <span>TXT</span>
+                <h3>Viral Hooks Generator</h3>
+                <p>Ready-to-use hooks for engaging short videos.</p>
+                <small>15 KB · Coming soon</small>
+            </article>
 
-                <a href="#resources" class="category-card">
-                    <span class="category-icon">🌍</span>
-                    <h3>Language Kits</h3>
-                    <p>Translation and caption resources.</p>
-                </a>
+            <article class="resource-card" data-category="video">
+                <span>ZIP</span>
+                <h3>Shorts Caption Kit</h3>
+                <p>Subtitle templates for short-form content.</p>
+                <small>100 KB · Coming soon</small>
+            </article>
 
-                <a href="#resources" class="category-card">
-                    <span class="category-icon">🎨</span>
-                    <h3>Visual Kits</h3>
-                    <p>Creative AI visual resources.</p>
-                </a>
+            <article class="resource-card" data-category="language">
+                <span>ZIP</span>
+                <h3>Multilingual Caption Kit</h3>
+                <p>Organize captions for international audiences.</p>
+                <small>100 KB · Coming soon</small>
+            </article>
 
-                <a href="#resources" class="category-card">
-                    <span class="category-icon">⚡</span>
-                    <h3>Workflow Kits</h3>
-                    <p>Templates and productivity tools.</p>
-                </a>
+            <article class="resource-card" data-category="video">
+                <span>ZIP</span>
+                <h3>Subtitle Formatting Kit</h3>
+                <p>Improve subtitle formatting and readability.</p>
+                <small>150 KB · Coming soon</small>
+            </article>
 
-            </div>
+            <article class="resource-card" data-category="visual">
+                <span>TXT</span>
+                <h3>Negative Prompt Collection</h3>
+                <p>Useful negative prompts for AI image creation.</p>
+                <small>30 KB · Coming soon</small>
+            </article>
 
-        </section>
+            <article class="resource-card" data-category="workflow">
+                <span>CSV</span>
+                <h3>Creator Workflow Planner</h3>
+                <p>Organize your content creation workflow.</p>
+                <small>30 KB · Coming soon</small>
+            </article>
 
-        <section class="resources" id="resources">
+        </div>
 
-            <div class="section-heading">
-                <span class="eyebrow">FREE DOWNLOADS</span>
-                <h2>Latest Resources</h2>
-                <p>Useful resources. Small files. No cost.</p>
-            </div>
+        <p id="emptyMessage" style="display:none;">
+            No resources found.
+        </p>
 
-            <div class="resource-grid" id="resourceGrid">
+    </div>
+</section>
 
-                <article class="resource-card">
-                    <div class="resource-icon">📝</div>
-                    <span class="resource-tag">VIDEO KITS</span>
-                    <h3>Viral Hooks Generator</h3>
-                    <p>Ready-to-use hooks for engaging short videos.</p>
-                    <div class="resource-footer">
-                        <span>TXT · 15 KB</span>
-                        <span>Coming soon</span>
-                    </div>
-                </article>
+</main>
 
-                <article class="resource-card">
-                    <div class="resource-icon">🎞️</div>
-                    <span class="resource-tag">VIDEO KITS</span>
-                    <h3>Shorts Caption Kit</h3>
-                    <p>Subtitle templates for short-form content.</p>
-                    <div class="resource-footer">
-                        <span>ZIP · 100 KB</span>
-                        <span>Coming soon</span>
-                    </div>
-                </article>
-
-                <article class="resource-card">
-                    <div class="resource-icon">🌐</div>
-                    <span class="resource-tag">LANGUAGE KITS</span>
-                    <h3>Multilingual Caption Kit</h3>
-                    <p>Organize captions for international audiences.</p>
-                    <div class="resource-footer">
-                        <span>ZIP · 100 KB</span>
-                        <span>Coming soon</span>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer class="footer">
-        <a href="#" class="logo">
-            AI Micro<span>Kits</span>
-        </a>
-
-        <p>Free resources for a creative world.</p>
+<footer class="footer">
+    <div class="container">
         <p>© 2026 AI MicroKits. All rights reserved.</p>
-    </footer>
+    </div>
+</footer>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
