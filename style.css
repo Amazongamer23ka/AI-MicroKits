@@ -417,3 +417,68 @@ body {
         font-size: 26px;
     }
 }
+
+/* =========================
+   FAQ SECTION
+========================= */
+
+.faq {
+    padding: 85px 8%;
+    background: var(--background);
+    border-top: 1px solid var(--border);
+}
+
+.faq .container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 45px;
+    background: linear-gradient(90deg, #a5b4fc, #38bdf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.faq-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.faq-item h3 {
+    color: var(--text);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.faq-item p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 550px) {
+    .faq {
+        padding: 60px 6%;
+    }
+
+    .faq h2 {
+        font-size: 26px;
+    }
+
+    .faq-item {
+        padding: 18px;
+    }
+}
