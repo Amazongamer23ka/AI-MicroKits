@@ -1,0 +1,85 @@
+# AI MicroKits
+# NEGATIVE PROMPT COLLECTION
+## Practical Negative Prompts for AI Image Generation
+
+==================================================
+
+## 1. WHAT ARE NEGATIVE PROMPTS?
+
+Negative prompts tell an AI image generator what you do NOT want to appear in an image.
+
+They can help reduce unwanted visual elements, improve consistency and guide the final result.
+
+Note: Results vary depending on the AI model and platform.
+
+## 2. GENERAL QUALITY NEGATIVE PROMPT
+
+Use this as a starting point:
+
+blurry, low quality, low resolution, pixelated, distorted, poorly rendered, bad composition, excessive noise, compression artifacts, oversaturated, underexposed, overexposed
+
+## 3. ANATOMY AND HUMAN FIGURES
+
+Useful for images containing people:
+
+deformed anatomy, unnatural proportions, distorted face, asymmetrical eyes, malformed hands, extra fingers, missing fingers, fused fingers, extra limbs, missing limbs, unnatural posture, poorly rendered facial features
+
+## 4. PORTRAIT PHOTOGRAPHY
+
+For cleaner portrait generations:
+
+blurry face, distorted facial features, unnatural skin texture, plastic skin, excessive smoothing, uneven eyes, poorly defined facial features, unnatural lighting, harsh shadows, overexposed skin
+
+## 5. PRODUCT PHOTOGRAPHY
+
+For product-focused images:
+
+distorted product shape, incorrect proportions, blurry details, unwanted reflections, distracting background, duplicate objects, floating objects, poor lighting, low detail, visual clutter
+
+## 6. LANDSCAPE AND NATURE
+
+For outdoor and environmental images:
+
+artificial textures, distorted trees, unrealistic water, oversaturated colors, blurry background, unnatural lighting, repetitive patterns, low detail, excessive fog
+
+## 7. DIGITAL ART AND ILLUSTRATION
+
+For digital artwork:
+
+unfinished sketch, rough lines, inconsistent style, messy composition, distorted objects, poor proportions, unwanted text, blurry details, low resolution, visual noise
+
+## 8. TEXT AND TYPOGRAPHY
+
+When generating images that should not contain unwanted writing:
+
+random letters, misspelled words, unreadable text, distorted typography, duplicate letters, gibberish text, unwanted watermark, unwanted logo
+
+## 9. BACKGROUND AND COMPOSITION
+
+For cleaner image compositions:
+
+cluttered background, distracting objects, duplicate elements, cropped subject, unwanted objects, poor framing, unbalanced composition, overlapping elements
+
+## 10. QUICK NEGATIVE PROMPT FORMULA
+
+Build your own negative prompt using this structure:
+
+[Quality issues] + [Subject problems] + [Lighting problems] + [Unwanted elements]
+
+Example:
+
+blurry, low resolution, distorted hands, unnatural proportions, poor lighting, distracting background, unwanted text
+
+## 11. QUICK TIPS
+
+- Start with a small number of relevant negative terms.
+- Match the negative prompt to the image you want.
+- Avoid adding contradictory instructions.
+- Test different combinations.
+- Remember that some AI models interpret negative prompts differently.
+- Review the generated image and adjust your prompt.
+
+==================================================
+
+AI MicroKits
+Simple Digital Resources for Smarter AI Creation.
