@@ -332,3 +332,16 @@ body {
     color: #0b0f19;
     transform: translateY(-2px);
 }
+
+.resource-card a.btn {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background-color: #6366f1 !important;
+    color: white !important;
+    padding: 14px 25px !important;
+    margin-top: 20px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+}
