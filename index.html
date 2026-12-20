@@ -188,7 +188,116 @@
 </section>
 
 </main>
+<section class="ideas" id="ideas">
+    <div class="container">
 
+        <h2>Share Your Idea</h2>
+
+        <p>
+            Tell us which kit you would like to see next.
+            The best ideas become new free resources.
+        </p>
+
+        <form id="ideaForm" class="idea-form" novalidate>
+
+            <input type="hidden" name="access_key" value="54a2b71e-7c96-47f9-8996-4029147aabe3">
+            <input type="hidden" name="subject" value="New idea for AI MicroKits">
+            <input type="hidden" name="from_name" value="AI MicroKits website">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+
+            <label for="ideaMessage">Your idea</label>
+            <textarea
+                id="ideaMessage"
+                name="message"
+                rows="5"
+                maxlength="1000"
+                placeholder="Example: a kit with ideas for educational carousels..."
+            ></textarea>
+
+            <label for="ideaName">Your name (optional)</label>
+            <input
+                type="text"
+                id="ideaName"
+                name="name"
+                maxlength="80"
+                placeholder="Name or nickname"
+            >
+
+            <label for="ideaEmail">Your email (optional, only if you want a reply)</label>
+            <input
+                type="email"
+                id="ideaEmail"
+                name="email"
+                maxlength="120"
+                placeholder="you@example.com"
+            >
+
+            <button type="submit" class="btn">Send Idea</button>
+
+            <p class="idea-status" id="ideaStatus" role="status" aria-live="polite"></p>
+
+            <p class="idea-privacy">
+                Ideas are sent privately to the site owner.
+                Please do not share personal information.
+            </p>
+
+        </form>
+
+    </div>
+</section>
+
+<script>
+(function () {
+    var form = document.getElementById("ideaForm");
+    if (!form) return;
+
+    var status = document.getElementById("ideaStatus");
+    var button = form.querySelector("button[type=submit]");
+
+    function show(text, type) {
+        status.textContent = text;
+        status.className = "idea-status " + (type || "");
+    }
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (form.elements["message"].value.trim().length < 5) {
+            show("Please write your idea first.", "error");
+            return;
+        }
+
+        button.disabled = true;
+        show("Sending...", "");
+
+        var data = {};
+        new FormData(form).forEach(function (value, key) {
+            data[key] = value;
+        });
+
+        fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify(data)
+        })
+            .then(function (response) { return response.json(); })
+            .then(function (result) {
+                if (result.success) {
+                    form.reset();
+                    show("Thank you! Your idea was sent.", "ok");
+                } else {
+                    show("Something went wrong. Please try again later.", "error");
+                }
+            })
+            .catch(function () {
+                show("Could not send. Check your connection and try again.", "error");
+            })
+            .then(function () {
+                button.disabled = false;
+            });
+    });
+})();
+</script>
 <footer class="footer">
     <div class="container">
         <p>© 2026 AI MicroKits. All rights reserved.</p>
