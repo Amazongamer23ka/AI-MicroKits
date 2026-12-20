@@ -1265,3 +1265,118 @@ body {
 [data-theme="light"] .resource-card .resource-format {
     color: #5b21b6;
 }
+
+
+/* =========================
+   SHARE YOUR IDEA (FORM)
+========================= */
+
+.ideas {
+    padding: 85px 8%;
+    background: var(--background);
+    border-top: 1px solid var(--border);
+}
+
+.ideas .container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.ideas h2 {
+    font-size: 32px;
+    margin-bottom: 14px;
+    color: var(--text);
+}
+
+.ideas > .container > p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.idea-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.idea-form label {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.idea-form input[type="text"],
+.idea-form input[type="email"],
+.idea-form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.idea-form textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.idea-form input:focus,
+.idea-form textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+.idea-form ::placeholder {
+    color: #64748b;
+}
+
+.idea-form .btn {
+    align-self: flex-start;
+    margin-top: 20px;
+    padding: 13px 30px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.idea-form .btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.idea-status {
+    min-height: 24px;
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.idea-status.ok {
+    color: #34d399;
+}
+
+.idea-status.error {
+    color: #fb7185;
+}
+
+.idea-privacy {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+[data-theme="light"] .idea-status.ok {
+    color: #15803d;
+}
+
+[data-theme="light"] .idea-status.error {
+    color: #be123c;
+}
