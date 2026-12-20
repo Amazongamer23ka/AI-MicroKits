@@ -1,0 +1,93 @@
+# AI MicroKits
+# THUMBNAIL PROMPT TEMPLATES
+## 20 fill-in-the-blank prompts for AI image generators
+
+==================================================
+
+## 1. HOW TO USE THESE TEMPLATES
+
+Replace every [WORD IN BRACKETS] with your own idea and paste the prompt into your AI image generator.
+
+Tips:
+- Keep the subject simple. One clear subject works better than many.
+- Leave empty space for your title text and add the text later in an editor. AI tools often make mistakes with words inside images.
+- Sizes: 16:9 (for example 1280x720) for YouTube thumbnails, 9:16 (for example 1080x1920) for Shorts, Reels and TikTok covers, 1:1 for square posts.
+- Results vary depending on the AI model and platform. Try a few versions and keep the best one.
+
+## 2. THE BASE FORMULA
+
+[SUBJECT] + [ACTION OR EMOTION] + [BACKGROUND] + [STYLE] + [LIGHTING] + [COMPOSITION]
+
+Example:
+a surprised creator looking at a glowing laptop, bright gradient background, bold modern style, dramatic rim lighting, subject on the right with empty space on the left
+
+## 3. YOUTUBE STYLE THUMBNAILS
+
+1. Close-up portrait of [SUBJECT] with a [EMOTION: shocked / excited / curious] expression, vibrant [COLOR] background, bold high-contrast style, soft studio lighting, subject on the right, empty space on the left for text, 16:9
+
+2. [SUBJECT] holding [OBJECT] towards the camera, bright [COLOR] and [COLOR] gradient background, clean and punchy look, high contrast, space at the top for a title, 16:9
+
+3. Split image comparison: left side [BEFORE SCENE], right side [AFTER SCENE], strong contrast between both sides, clean dividing line, bright colors, 16:9
+
+4. [OBJECT OR TOOL] floating in the center with glowing light behind it, dark background, neon [COLOR] accents, dramatic lighting, empty space on both sides for text, 16:9
+
+## 4. TECH AND AI THEMES
+
+5. futuristic [DEVICE: laptop / phone / robot] on a desk, soft glowing [COLOR] light, dark modern workspace, shallow depth of field, clean composition, empty space on the left
+
+6. abstract glowing network of lines and nodes in [COLOR] on a dark background, minimal, modern tech style, centered subject, large empty areas for text
+
+7. friendly small robot assistant helping a creator at a desk, soft colors, simple flat illustration style, bright background, space on the right
+
+8. [TOOL OR TOPIC] concept shown as a simple icon in the center, minimal gradient background, soft shadows, modern clean design, lots of empty space
+
+## 5. EDUCATIONAL AND TUTORIAL THEMES
+
+9. clean desk with [OBJECTS RELATED TO TOPIC] seen from above, soft natural light, minimal colors, organized layout, empty space in the center for a title
+
+10. chalkboard style background with simple hand-drawn shapes about [TOPIC], clean educational look, high readability, space on the left
+
+11. step-by-step concept: three simple icons connected by arrows showing [STEP 1], [STEP 2] and [STEP 3], flat design, bright colors, white background
+
+12. [SUBJECT] pointing at an empty area next to them, friendly expression, simple colorful background, clean professional look, 16:9
+
+## 6. CINEMATIC AND STORY THEMES
+
+13. cinematic shot of [SUBJECT] in [PLACE], dramatic golden hour lighting, shallow depth of field, rich colors, wide composition, space for title at the bottom
+
+14. moody dark scene with [SUBJECT] lit by a single colored light, mysterious atmosphere, high contrast, subject on the left, empty space on the right
+
+15. [SUBJECT] walking towards a bright light in a long corridor, cinematic composition, symmetrical framing, soft fog, vertical 9:16
+
+## 7. VERTICAL COVERS FOR SHORTS, REELS AND TIKTOK
+
+16. vertical cover, [SUBJECT] centered in the middle third of the image, bold [COLOR] background, plenty of empty space at the top and bottom for text, 9:16
+
+17. vertical minimal cover with a single [OBJECT] and a soft pastel gradient, clean and modern, large empty space at the top, 9:16
+
+18. vertical cover with [SUBJECT] and bright pop-art style shapes in the background, energetic mood, safe margins around the edges, 9:16
+
+## 8. SQUARE AND CAROUSEL COVERS
+
+19. flat design illustration about [TOPIC], simple shapes, limited palette of [COLOR], [COLOR] and [COLOR], large empty area in the center, 1:1
+
+20. minimalist background texture in [COLOR] with soft light and subtle grain, no objects, perfect as a base for text, 1:1
+
+## 9. STYLE WORDS YOU CAN MIX IN
+
+Looks: minimalist, bold, flat illustration, 3D render, cinematic, retro, clean, editorial, pop art
+Lighting: soft studio light, rim light, golden hour, neon glow, natural window light
+Mood: energetic, calm, mysterious, friendly, professional, playful
+Composition: close-up, wide shot, centered subject, rule of thirds, empty space for text
+
+## 10. QUICK IMPROVEMENT CHECKLIST
+
+[ ] One clear subject
+[ ] Strong contrast between subject and background
+[ ] Space left for your text
+[ ] Readable even when the image is very small
+[ ] No distorted hands or faces (regenerate if needed)
+
+Tip: combine these prompts with the Negative Prompt Collection to reduce unwanted details.
+
+# AI MicroKits - Free resources for creators
