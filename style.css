@@ -1171,3 +1171,97 @@ body {
     -webkit-background-clip: text;
     background-clip: text;
 }
+
+
+/* =========================
+   EASIER TO READ (bigger text + better contrast)
+========================= */
+
+body {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+:root {
+    --muted: #bcbcd0;
+}
+
+:root[data-theme="light"] {
+    --muted: #4a4760;
+}
+
+.header nav a {
+    font-size: 16px;
+}
+
+.hero p {
+    font-size: 19px;
+}
+
+#searchInput {
+    font-size: 16px;
+}
+
+.category-grid button {
+    font-size: 15px;
+}
+
+.resource-card > span {
+    font-size: 12px;
+}
+
+.resource-card h3 {
+    font-size: 21px;
+}
+
+.resource-card p {
+    font-size: 16px;
+    color: #c8c8d6;
+}
+
+.resource-card small,
+.resource-meta small {
+    font-size: 13px;
+    color: #bcbccc;
+}
+
+.resource-card .resource-format {
+    font-size: 13px;
+    color: #dcdce6;
+}
+
+.resource-card > a,
+.resource-card > a:not(.btn) {
+    font-size: 15px;
+}
+
+.features-intro,
+.about p,
+.contact p {
+    font-size: 17px;
+}
+
+.feature-card h3,
+.faq-item h3 {
+    font-size: 19px;
+}
+
+.feature-card p,
+.faq-item p,
+.category-card p,
+.category-card span {
+    font-size: 16px;
+}
+
+[data-theme="light"] .resource-card p {
+    color: var(--muted);
+}
+
+[data-theme="light"] .resource-card small,
+[data-theme="light"] .resource-meta small {
+    color: var(--muted);
+}
+
+[data-theme="light"] .resource-card .resource-format {
+    color: #5b21b6;
+}
