@@ -1380,3 +1380,6 @@ body {
 [data-theme="light"] .idea-status.error {
     color: #be123c;
 }
+
+[hidden] { display: none !important; }
+#historyList li { margin: 12px 0; }
