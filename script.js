@@ -107,3 +107,85 @@ document.addEventListener("DOMContentLoaded", () => {
     console.log("AI MicroKits successfully loaded.");
 
 });
+// Category view
+
+function showCategory() {
+    const grid = document.getElementById("categoryGrid");
+    const view = document.getElementById("categoryView");
+    if (!grid || !view) return;
+
+    const names = { video: "Video Kits", language: "Language Kits", visual: "Visual Kits", workflow: "Workflow Kits" };
+    const key = location.hash.slice(1);
+    const valid = Object.hasOwn(names, key);
+
+    grid.hidden = valid;
+    view.hidden = !valid;
+    if (!valid) return;
+
+    document.getElementById("categoryTitle").textContent = names[key];
+    let count = 0;
+    view.querySelectorAll(".resource-card").forEach(card => {
+        card.hidden = card.dataset.category !== key;
+        if (!card.hidden) count++;
+    });
+    document.getElementById("categoryEmpty").hidden = count > 0;
+}
+
+// Download history
+
+const HISTORY_KEY = "microkitsDownloads";
+
+function readHistory() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(HISTORY_KEY));
+        return Array.isArray(saved) ? saved : [];
+    } catch {
+        return [];
+    }
+}
+
+function saveDownload(title, page) {
+    const list = readHistory().filter(item => item.title !== title);
+    list.unshift({ title, page, date: new Date().toISOString() });
+    try {
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(list));
+    } catch {}
+}
+
+function renderHistory() {
+    const ul = document.getElementById("historyList");
+    if (!ul) return;
+
+    const list = readHistory();
+    ul.replaceChildren(...list.map(item => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = "resources/" + item.page;
+        a.textContent = item.title;
+        li.append(a, " · " + new Date(item.date).toLocaleString());
+        return li;
+    }));
+    document.getElementById("historyEmpty").hidden = list.length > 0;
+    document.getElementById("clearHistory").hidden = list.length === 0;
+}
+
+window.addEventListener("hashchange", showCategory);
+window.addEventListener("pageshow", renderHistory);
+
+document.addEventListener("click", event => {
+    if (event.target.closest("#clearHistory")) {
+        try { localStorage.removeItem(HISTORY_KEY); } catch {}
+        renderHistory();
+        return;
+    }
+
+    const link = event.target.closest("a.btn");
+    if (link && /myupload\.us|downloads\//.test(link.getAttribute("href"))) {
+        saveDownload(
+            document.querySelector("h1").textContent.trim(),
+            location.pathname.split("/").pop()
+        );
+    }
+});
+
+showCategory();
