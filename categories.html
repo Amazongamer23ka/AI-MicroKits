@@ -19,6 +19,7 @@
             <a href="index.html">Home</a>
             <a href="categories.html">Categories</a>
             <a href="about.html">About</a>
+            <a href="history.html">My Downloads</a>
         </nav>
     </div>
 </header>
@@ -39,27 +40,27 @@
 <section class="categories-page">
     <div class="container">
 
-        <div class="category-grid">
+        <div class="category-grid" id="categoryGrid">
 
-            <a href="index.html#resources" class="category-card">
+            <a href="#video" class="category-card">
                 <h2>Video Kits</h2>
                 <p>Templates and tools for short-form video creation.</p>
                 <span>Explore Resources →</span>
             </a>
 
-            <a href="index.html#resources" class="category-card">
+            <a href="#language" class="category-card">
                 <h2>Language Kits</h2>
                 <p>Resources for language learning and communication.</p>
                 <span>Explore Resources →</span>
             </a>
 
-            <a href="index.html#resources" class="category-card">
+            <a href="#visual" class="category-card">
                 <h2>Visual Kits</h2>
                 <p>Prompts and resources for AI image creation.</p>
                 <span>Explore Resources →</span>
             </a>
 
-            <a href="index.html#resources" class="category-card">
+            <a href="#workflow" class="category-card">
                 <h2>Workflow Kits</h2>
                 <p>Tools to organize tasks and improve productivity.</p>
                 <span>Explore Resources →</span>
@@ -68,6 +69,101 @@
         </div>
 
     </div>
+<div class="resources" id="categoryView" hidden>
+    <div class="container">
+        <p><a href="#">← All categories</a></p>
+        <h2 id="categoryTitle"></h2>
+        <div class="resource-grid">
+
+            <article class="resource-card" data-category="video">
+                <span class="resource-format">TXT</span>
+                <h3>Viral Hooks Generator</h3>
+                <p>
+                    Create stronger video openings with 60 ready-to-use
+                    hooks designed to capture attention and spark curiosity.
+                </p>
+                <div class="resource-meta">
+                    <small>Video Kits</small>
+                    <small>Free Download</small>
+                </div>
+                <a href="resources/viral-hooks.html">Explore Resource →</a>
+            </article>
+
+            <article class="resource-card" data-category="video">
+                <span class="resource-format">TXT</span>
+                <h3>Shorts Script Templates</h3>
+                <p>
+                    Plan engaging short-form videos with 10 customizable
+                    script templates for TikTok, Reels and YouTube Shorts.
+                </p>
+                <div class="resource-meta">
+                    <small>Video Kits</small>
+                    <small>Free Download</small>
+                </div>
+                <a href="resources/shorts-script-templates.html">Explore Resource →</a>
+            </article>
+
+            <article class="resource-card" data-category="video">
+                <span class="resource-format">TXT</span>
+                <h3>Social Media Caption Templates</h3>
+                <p>
+                    Write better social media posts with 50 customizable
+                    captions for promotions, engagement and community building.
+                </p>
+                <div class="resource-meta">
+                    <small>Video Kits</small>
+                    <small>Free Download</small>
+                </div>
+                <a href="resources/social-media-caption-templates.html">Explore Resource →</a>
+            </article>
+
+            <article class="resource-card" data-category="video">
+                <span class="resource-format">TXT</span>
+                <h3>Subtitle Formatting Kit</h3>
+                <p>
+                    Make your videos easier to follow with practical
+                    subtitle guidelines, formatting examples and templates.
+                </p>
+                <div class="resource-meta">
+                    <small>Video Kits</small>
+                    <small>Free Download</small>
+                </div>
+                <a href="resources/subtitle-formatting-kit.html">Explore Resource →</a>
+            </article>
+
+            <article class="resource-card" data-category="visual">
+                <span class="resource-format">TXT</span>
+                <h3>Negative Prompt Collection</h3>
+                <p>
+                    Refine AI-generated images with carefully organized
+                    negative prompts for different visual styles and subjects.
+                </p>
+                <div class="resource-meta">
+                    <small>Visual Kits</small>
+                    <small>Free Download</small>
+                </div>
+                <a href="resources/negative-prompt-collection.html">Explore Resource →</a>
+            </article>
+
+            <article class="resource-card" data-category="workflow">
+                <span class="resource-format">CSV</span>
+                <h3>Creator Workflow Planner</h3>
+                <p>
+                    Keep your content projects organized by tracking tasks,
+                    priorities, deadlines and publishing schedules.
+                </p>
+                <div class="resource-meta">
+                    <small>Workflow Kits</small>
+                    <small>Free Download</small>
+                </div>
+                <a href="resources/creator-workflow-planner.html">Explore Resource →</a>
+            </article>
+
+        </div>
+        <p id="categoryEmpty" hidden>Coming soon. No resources in this category yet.</p>
+    </div>
+</div>
+
 </section>
 
 </main>
@@ -78,9 +174,7 @@
     </div>
 </footer>
 
+<script src="script.js"></script>
 
-    <script data-goatcounter="https://amazongamer.goatcounter.com/count"
-    async src="//gc.zgo.at/count.js"></script>
-    <script src="theme.js"></script>
 </body>
 </html>
