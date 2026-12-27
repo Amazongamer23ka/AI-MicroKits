@@ -219,3 +219,11 @@ browseButton?.addEventListener("click", event => {
     }
     requestAnimationFrame(step);
 });
+
+// Contador de recursos
+const resourceCount = document.getElementById("resourceCount");
+
+if (resourceCount) {
+    resourceCount.textContent =
+        document.querySelectorAll("#resources article.resource-card").length;
+}
