@@ -1390,13 +1390,24 @@ body {
     cursor: pointer;
 }
 
-.resource-card a::after {
+.resource-card > a {
+    position: static !important;
+    transform: none !important;
+    animation: none !important;
+    filter: none !important;
+    will-change: auto !important;
+}
+
+.resource-card > a::after {
     content: "";
     position: absolute;
     inset: 0;
 }
 
-.resource-card:hover,
+.resource-card::after {
+    pointer-events: none;
+}
+
 .resource-card:focus-within {
     outline: 2px solid #a78bfa;
 }
