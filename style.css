@@ -1383,3 +1383,20 @@ body {
 
 [hidden] { display: none !important; }
 #historyList li { margin: 12px 0; }
+
+/* Cartão inteiro clicável */
+.resource-card {
+    position: relative;
+    cursor: pointer;
+}
+
+.resource-card a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.resource-card:hover,
+.resource-card:focus-within {
+    outline: 2px solid #a78bfa;
+}
