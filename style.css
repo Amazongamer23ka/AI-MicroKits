@@ -1384,13 +1384,13 @@ body {
 [hidden] { display: none !important; }
 #historyList li { margin: 12px 0; }
 
-/* Cartão inteiro clicável */
-.resource-card {
+/* Cartão inteiro clicável: só nas listas */
+article.resource-card {
     position: relative;
     cursor: pointer;
 }
 
-.resource-card > a {
+article.resource-card > a {
     position: static !important;
     transform: none !important;
     animation: none !important;
@@ -1398,16 +1398,16 @@ body {
     will-change: auto !important;
 }
 
-.resource-card > a::after {
+article.resource-card > a::after {
     content: "";
     position: absolute;
     inset: 0;
 }
 
-.resource-card::after {
+article.resource-card::after {
     pointer-events: none;
 }
 
-.resource-card:focus-within {
+article.resource-card:focus-within {
     outline: 2px solid #a78bfa;
 }
