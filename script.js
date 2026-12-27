@@ -194,7 +194,7 @@ showCategory();
 const browseButton = document.querySelector('.hero-buttons a[href="#resources"]');
 
 browseButton?.addEventListener("click", event => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     event.preventDefault();
 
     const DURATION = 1400; // maior = mais lento
