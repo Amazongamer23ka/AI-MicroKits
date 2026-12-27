@@ -1425,3 +1425,18 @@ article.resource-card:focus-within {
 #resources::before {
     display: none;
 }
+/* Etiqueta com o número de recursos */
+.resource-count {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 7px 16px;
+    border: 1px solid rgba(167, 139, 250, 0.35);
+    border-radius: 999px;
+    background: rgba(139, 92, 246, 0.1);
+    color: #c4b5fd;
+    font-size: 14px;
+}
+
+.resource-count strong {
+    color: #fff;
+}
