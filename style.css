@@ -1411,3 +1411,17 @@ article.resource-card::after {
 article.resource-card:focus-within {
     outline: 2px solid #a78bfa;
 }
+
+/* Página inicial mais compacta */
+.hero {
+    min-height: 0;
+    padding: 70px 8% 40px;
+}
+
+#resources {
+    padding-top: 40px;
+}
+
+#resources::before {
+    display: none;
+}
