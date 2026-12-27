@@ -189,3 +189,33 @@ document.addEventListener("click", event => {
 });
 
 showCategory();
+
+// Deslizar devagar até os recursos
+const browseButton = document.querySelector('.hero-buttons a[href="#resources"]');
+
+browseButton?.addEventListener("click", event => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    event.preventDefault();
+
+    const DURATION = 1400; // maior = mais lento
+    const header = document.querySelector(".header");
+    const fixed = ["fixed", "sticky"].includes(getComputedStyle(header).position);
+    const start = window.scrollY;
+    const distance = document.getElementById("resources").getBoundingClientRect().top
+        - (fixed ? header.offsetHeight : 0);
+    const began = performance.now();
+
+    let cancelled = false;
+    const cancel = () => { cancelled = true; };
+    ["wheel", "touchstart", "keydown"].forEach(type =>
+        addEventListener(type, cancel, { once: true, passive: true }));
+
+    function step(now) {
+        if (cancelled) return;
+        const t = Math.min((now - began) / DURATION, 1);
+        const ease = t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
+        window.scrollTo({ top: start + distance * ease, behavior: "instant" });
+        if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+});
