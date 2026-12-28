@@ -1377,6 +1377,9 @@ body {
     color: #15803d;
 }
 
+
+
+
 [data-theme="light"] .idea-status.error {
     color: #be123c;
 }
@@ -1477,3 +1480,8 @@ div.resource-card hr {
 }
 
 div.resource-card .btn { margin-top: 16px; }
+
+/* Sem etiqueta só nas páginas de dentro */
+.resource-tag {
+    display: none !important;
+}
